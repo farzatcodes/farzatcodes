@@ -15,7 +15,7 @@
 
 I'm a web developer, designer, and entrepreneur passionate about building websites, digital products, and online businesses.
 
-* 🌐 Founder of Digital Harbor
+* 🌐 Founder of Tasmio
 * 💻 Building websites, SaaS products, and automation tools
 * 🎨 Focused on UI/UX, branding, and conversion optimization
 * 📈 Interested in SEO, digital growth, and online business systems
